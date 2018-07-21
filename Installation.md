@@ -4,9 +4,9 @@ The package of hutspot can be installed or downloaded from my [OBS repository]( 
 Download the latest rpm and install it for example with:
 
 ```
-curl http://repo.merproject.org/obs/home:/wdehoog:/hutspot/sailfish_latest_armv7hl/armv7hl/hutspot-0.1+master.20180721170904.534935e-1.23.1.armv7hl.rpm -o hutspot-0.1+master.20180721170904.534935e-1.23.1.armv7hl.rpm
+curl http://repo.merproject.org/obs/home:/wdehoog:/hutspot/sailfish_latest_armv7hl/armv7hl/hutspot-0.1+master.20180721212814.979dd1a-1.24.1.armv7hl.rpm -o hutspot-0.1+master.20180721212814.979dd1a-1.24.1.armv7hl.rpm
 
-devel-su pkcon install-local hutspot-0.1+master.20180721170904.534935e-1.23.1.armv7hl.rpm
+devel-su pkcon install-local hutspot-0.1+master.20180721212814.979dd1a-1.24.1.armv7hl.rpm
 ```
 
 ### Install from repository
