@@ -3,8 +3,14 @@ You can turn your sailfish device into a Spotify Connect Player using Librespot.
 When building [LibreSpot](https://github.com/librespot-org/librespot) you get an executable that can be used as a Spotify Connect Player. It shows up in the Spotify app and webbased player. With some luck it also appears in the list received with getMyDevices (web api).
 
 ### Build on OBS
-On [OBS](https://api.merproject.org/package/binaries/home:wdehoog:librespot/librespot?repository=sailfishos_armv7hl) you can find a package to install it on Sailfish. It also installs a systemd service file but ```librespot``` is not started automatically. To start it use ```systemctl --user start librespot```. Edit ```/etc/default/librespot``` to suit your needs. If you do want to have it start at boot see the last lines in ```/etc/systemd/user/librespot.service```. 
-Note that after installation ```pulseaudio``` needs to be restarted, see below.
+On [OBS](https://api.merproject.org/package/binaries/home:wdehoog:librespot/librespot?repository=sailfishos_armv7hl) you can find a package to install it on Sailfish. For example:
+```
+devel-su pkcon install-local librespot-master_20180518-1.16.1.armv7hl.rpm
+```
+Note that after installation ```pulseaudio``` needs to be restarted due to permission to stream audio, see below.
+
+The package also installs a systemd service file but the ```librespot``` service is not started automatically. To launch it use ```systemctl --user start librespot``` (as user nemo). You can edit ```/etc/default/librespot``` to suit your needs. 
+If you do want to have it start at boot see the last lines in ```/etc/systemd/user/librespot.service```. 
 
 ### Build it
 Getting cross-compiling working with pulseaudio enabled proved too hard for me so I have built on a BananaPi. Should probably work on a RaspberryPi as well. For pulseaudio you also need to install ```libpulse-dev```. 
@@ -17,6 +23,7 @@ There is an Issue about cross compiling with pulseaudio support: [Docker compile
 
 Since the kernel on my phone (Oneplus One) is old (3.4.67) I needed to patch librespot see [Librespot for kernel < 3.9](https://github.com/librespot-org/librespot/wiki/Compile-librespot-for-kernel-prior-3.9).
 
+### Permission to stream audio
 To allow LibreSpot to use pulseaudio (and have a non muted sink-input) create /etc/pulse/xpolicy.conf.d/librespot.conf: (as root)
 ```
 [stream]
@@ -32,9 +39,10 @@ systemctl --user restart pulseaudio
 
 Launching the player is done for example with: (as nemo)
 ```
-./librespot -n Sailfish -b 320 -v --backend pulseaudio
+librespot -n Sailfish -b 320 -v --backend pulseaudio
 ```
 
+### Device Discovery
 As said discovery of the device is problematic. When used once from a real Spotify app the device shows up in lists. Maybe using the commandline options ```--username``` and ```--password``` will make it show up for a while.
 
 However now the password will be visible in the process list and service status.
