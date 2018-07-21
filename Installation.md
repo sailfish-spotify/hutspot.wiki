@@ -4,33 +4,33 @@ The package of hutspot can be installed or downloaded from my [OBS repository]( 
 Download the latest rpm and install it for example with:
 
 ```
-curl -o librespot-master_20180518-1.16.1.armv7hl.rpm http://repo.merproject.org/obs/home:/wdehoog:/librespot/sailfishos_armv7hl/armv7hl/librespot-master_20180518-1.16.1.armv7hl.rpm
+curl http://repo.merproject.org/obs/home:/wdehoog:/hutspot/sailfish_latest_armv7hl/armv7hl/hutspot-0.1+master.20180721170904.534935e-1.23.1.armv7hl.rpm -o hutspot-0.1+master.20180721170904.534935e-1.23.1.armv7hl.rpm
 
-devel-su pkcon install-local librespot-master_20180518-1.16.1.armv7hl.rpm
+devel-su pkcon install-local hutspot-0.1+master.20180721170904.534935e-1.23.1.armv7hl.rpm
 ```
 
 ### Install from repository
 To add this repository:
 
 ```
-devel-su ssu ar wdehoog-librespot http://repo.merproject.org/obs/home:/wdehoog:/hutspot/sailfish_latest_armv7hl/
+devel-su ssu ar wdehoog-hutspot http://repo.merproject.org/obs/home:/wdehoog:/hutspot/sailfish_latest_armv7hl/
 ```
 
 Then install with
 
 ```
-devel-su pkcon ref wdehoog-librespot
-devel-su pkcon install librespot
+devel-su pkcon ref wdehoog-hutspot
+devel-su pkcon install hutspot
 ```
 
 ### Uninstall
 
 ```
-devel-su pkcon remove librespot
+devel-su pkcon remove htspot
 ```
 
 Remove the repository
 ```
-devel-su ssu dr wdehoog-librespot
-devel-su ssu rr wdehoog-librespot
+devel-su ssu dr wdehoog-hutspot
+devel-su ssu rr wdehoog-hutspot
 ```
