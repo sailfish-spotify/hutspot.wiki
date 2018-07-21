@@ -1,0 +1,25 @@
+## Operating
+ 
+At startup authorization is done using a webview or external browser window. The tokens are saved so a next startup might not need a login. Still this webview/browser window will apear. When authorization is successful you can switch to the app.
+
+There are some 'main' pages
+
+ * New Releases (albums)
+ * Top Stuff (artists/tracks)
+ * My Stuff (albums/artists/playlists/tracks)
+ * Search (albums/artists/playlists/tracks)
+
+Opening one of these pages will clear the current Page stack
+The Playing page can always be opened and will be put on top of the Page stack.
+
+Viewing an Album/Artists/Playlist will add a new page to the stack. There is no programmed limit on the number of them.
+
+A panel, normally hidden, contains buttons to open the various pages. The panel becomes visible when clicking on the icon next to the page header.
+
+Various:
+
+ * Device Page: A list is shown of known play devices. The current one is  highlighted. Using the context menu (long press) you select another device.
+ * Various actions can triggered  using the context menu (long press)
+ * For some lists the nex/previous set (paging) can be retrieved using the Push/Pull menus
+ * The Playing page shows what is currently playing and contains various player controls.
+ * Pause/Next/Previous can also be done on the Cover page or the controls on the Lock Screen.
