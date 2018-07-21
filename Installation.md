@@ -19,7 +19,7 @@ devel-su ssu ar wdehoog-hutspot http://repo.merproject.org/obs/home:/wdehoog:/hu
 Then install with
 
 ```
-devel-su pkcon ref wdehoog-hutspot
+devel-su pkcon refresh wdehoog-hutspot
 devel-su pkcon install hutspot
 ```
 
