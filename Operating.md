@@ -16,6 +16,12 @@ Viewing an Album/Artists/Playlist will add a new page to the stack. There is no 
 
 A panel, normally hidden, contains buttons to open the various pages. The panel becomes visible when clicking on the icon next to the page header.
 
+The Settings page allows to configure:
+  * The number of results per request. Spotify seems to have a maximum of 50.
+  * Use external Browser or a Webview to login at Spotify. 
+  * Start Librespot when launched and stop it on exit. 
+  * Start Librespot or stop it.
+
 Various:
 
  * Device Page: A list is shown of known play devices. The current one is  highlighted. Using the context menu (long press) you select another device.
@@ -23,3 +29,4 @@ Various:
  * For some lists the nex/previous set (paging) can be retrieved using the Push/Pull menus
  * The Playing page shows what is currently playing and contains various player controls.
  * Pause/Next/Previous can also be done on the Cover page or the controls on the Lock Screen.
+ * Settings are saved in ```.local/share/wdehoog/hutspot/``` and ```.cache/wdehoog/hutspot```
