@@ -22,7 +22,7 @@ The Settings page allows to configure:
   * Start Librespot when launched and stop it on exit. 
   * Start Librespot or stop it.
 
-The icons in the tool bar mean:
+The icons in the tool bar mean:<br>
 <img src="https://github.com/wdehoog/hutspot/raw/master/screenshots/navbar.jpg" width="270">
   * Music: Playing page
   * Plus: New Releases [age
