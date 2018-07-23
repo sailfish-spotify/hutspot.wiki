@@ -22,6 +22,17 @@ The Settings page allows to configure:
   * Start Librespot when launched and stop it on exit. 
   * Start Librespot or stop it.
 
+The icons in the tool bar mean:
+![](https://github.com/wdehoog/hutspot/raw/master/screenshots/navbar.jpg)
+  * Music: Playing page
+  * Plus: New Releases [age
+  * Person: My Stuff page
+  * Like: Top Stuff page
+  * Magnifier: Search page
+  * Speaker: Devices page
+  * Gear: Settings page
+  * Info: About page
+
 Various:
 
  * Device Page: A list is shown of known play devices. The current one is  highlighted. Using the context menu (long press) you select another device.
