@@ -23,7 +23,7 @@ The Settings page allows to configure:
   * Start Librespot or stop it.
 
 The icons in the tool bar mean:
-![](https://github.com/wdehoog/hutspot/raw/master/screenshots/navbar.jpg)
+<img src="https://github.com/wdehoog/hutspot/raw/master/screenshots/navbar.jpg" width="540">
   * Music: Playing page
   * Plus: New Releases [age
   * Person: My Stuff page
