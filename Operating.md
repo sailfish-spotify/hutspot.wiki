@@ -34,7 +34,7 @@ The Settings page allows to configure:
   * Which menu implementation to use
   * Have the player as an attached page
 
-The menu list:
+The menu list:<br>
 <img src="https://github.com/sailfish-spotify/hutspot/blob/master/screenshots/menu-as-list.jpg" width="270">
 
 The icons in the tool bar mean:<br>
