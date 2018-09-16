@@ -8,8 +8,10 @@ On [OBS](https://api.merproject.org/package/binaries/home:wdehoog:librespot/libr
 curl http://repo.merproject.org/obs/home:/wdehoog:/librespot/sailfishos_armv7hl/armv7hl/librespot-master_20180518-1.16.1.armv7hl.rpm -o librespot-master_20180518-1.16.1.armv7hl.rpm
 
 devel-su pkcon install-local librespot-master_20180518-1.16.1.armv7hl.rpm
+
+systemctl --user restart pulseaudio
 ```
-**Note that after installation ```pulseaudio``` needs to be restarted due to permission to stream audio, see below.**
+**Note that after installation ```pulseaudio``` really needs to be restarted due to permission to stream audio, see below.**
 
 The package also installs a systemd service file but the ```librespot``` service is not started automatically. To launch it use ```systemctl --user start librespot``` (as user nemo). You can edit ```/etc/default/librespot``` to suit your needs. 
 If you do want to have it start at boot see the last lines in ```/etc/systemd/user/librespot.service```. 
