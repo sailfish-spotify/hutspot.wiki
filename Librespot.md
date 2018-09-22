@@ -14,7 +14,7 @@ systemctl --user restart pulseaudio
 **Note that after installation ```pulseaudio``` really needs to be restarted due to permission to stream audio, see below.**
 
 The package also installs a systemd service file but the ```librespot``` service is not started automatically. To launch it use ```systemctl --user start librespot``` (as user nemo). You can edit ```/etc/default/librespot``` to suit your needs. 
-If you do want to have it start at boot see the last lines in ```/etc/systemd/user/librespot.service```. 
+Unfortunately I do not know how to get Librespot service started at boot. See [Issue #11](https://github.com/sailfish-spotify/hutspot/issues/37)
 
 Cargo, the rust builder, cannot download packages on demand on OBS so I needed to create a vendor archive. Unfortunately I could not create one that contained all required package versions so I manually edited the Cargo.toml and Cargo.lock files to 'fix' some dependencies.
 
