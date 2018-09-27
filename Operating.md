@@ -55,4 +55,4 @@ Various:
  * For some lists the nex/previous set (paging) can be retrieved using the Push/Pull menus
  * The Playing page shows what is currently playing and contains various player controls.
  * Pause/Next/Previous can also be done on the Cover page or the controls on the Lock Screen.
- * Settings are saved in ```.local/share/wdehoog/hutspot/``` and ```.cache/wdehoog/hutspot```
+ * Settings are saved in ```.local/share/wdehoog/hutspot/``` and ```.cache/wdehoog/hutspot``` and dconf (```dconf list /hutspot/```)
