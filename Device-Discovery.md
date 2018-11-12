@@ -1,7 +1,8 @@
 The list of devices to play a track on is given by Spotify (web-api /me/player/devices). Spotify needs to know the device exists.
 
-The official apps and applications discover new devices using zeroconf. I had added functionality to hutspot that discovered all devices on your network. It uses avahi and some http stuff. But when found there is no way to tell Spotify the device exists. Some encrypted info (blob) needs to be send to the Spotify servers but I could not find how to produce that info.
+The official apps and applications discover new devices using zeroconf and some http requests. Hutspot tries do do the same and can discover connect devices on your network. 
 
-Librespot can store and reuse the credentials (see the [wiki](https://github.com/sailfish-spotify/hutspot/wiki/Librespot)) but this is not ideal.
+To let Spotify know the device exists some encrypted info (authorization blob) needs to be sent to the Spotify servers. Librespot can store and reuse the credentials (see the [wiki](https://github.com/sailfish-spotify/hutspot/wiki/Librespot)) and these are used by Hutspot to register the connect device. On success the device appears in the list provided by the Spotify Web-API. Note that it is a bit flaky so it can require some list refreshing and retries.
 
-If you know of a way to register a device at the Spotify servers so it appears on the devices list please do tell me.
+This is currently only tested with devices running Librespot (raspberry pi and banana pi).
+
