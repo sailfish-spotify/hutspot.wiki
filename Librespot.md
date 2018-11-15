@@ -5,9 +5,9 @@ When building [LibreSpot](https://github.com/librespot-org/librespot) you get an
 ### Build on OBS
 On [OBS](https://api.merproject.org/package/binaries/home:wdehoog:librespot/librespot?repository=sailfishos_armv7hl) you can find a package to install it on Sailfish. For example:
 ```
-curl http://repo.merproject.org/obs/home:/wdehoog:/librespot/sailfishos_armv7hl/armv7hl/librespot-master_20180518-1.16.1.armv7hl.rpm -o librespot-master_20180518-1.16.1.armv7hl.rpm
+curl http://repo.merproject.org/obs/home:/wdehoog:/librespot/sailfishos_armv7hl/armv7hl/librespot-master_20180518-1.16.2.armv7hl.rpm -o librespot-master_20180518-1.16.2.armv7hl.rpm
 
-devel-su pkcon install-local librespot-master_20180518-1.16.1.armv7hl.rpm
+devel-su pkcon install-local librespot-master_20180518-1.16.2.armv7hl.rpm
 
 systemctl --user restart pulseaudio
 ```
