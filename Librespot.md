@@ -60,3 +60,5 @@ librespot --cache /home/nemo/.cache/librespot --username <USERNAME> -n test
 ```
 the service can use the cached credentials without showing it in the process or
 service lists.
+
+**Note**: from 2019-01-05 on hutspot has a dialog to register your Spotify credentials with Librespot. Se te PullDown menu in the Settings page. It can only work with librespot-master_20180518-1.20.1 or later (it needs to be able to read the passworden from stdin).
