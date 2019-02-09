@@ -1,1 +1,1 @@
-Welcome to the hutspot wiki
+See [sailfish-spotify.github.io/hutspot](https://sailfish-spotify.github.io/hutspot/)
